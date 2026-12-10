@@ -1389,3 +1389,22 @@
     margin-right: 82px;
   }
 }
+
+/* Keep the "Bachelor - International Marketing" title on a single line */
+.u-section-3 .u-text-2.u-title-oneline {
+  margin-right: 0;
+  white-space: nowrap;
+}
+
+/* On small screens the date no longer fits beside the title: put it below */
+@media (max-width: 767px) {
+  .u-section-3 .u-text-2.u-title-oneline + .u-text-6 {
+    margin-top: 6px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-3 .u-text-2.u-title-oneline {
+    font-size: 1.25rem;
+  }
+}
